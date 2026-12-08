@@ -786,6 +786,28 @@
   ],
   "repositories": [
     {
+      "full_name": "Anchen-AI4Math/zeta9-research-notes",
+      "url": "https://github.com/Anchen-AI4Math/zeta9-research-notes",
+      "title": "Research Notes on ζ(9)",
+      "area": "number-theory",
+      "doi": "10.5281/zenodo.22951155",
+      "research_stage": "research-notes; open problem",
+      "verification_status": "Archived finite computations and abstract Lean results; no proof of the irrationality of ζ(9)",
+      "publication_status": "Public research notes, Zenodo v0.1",
+      "indexed_on": "2026-12-08"
+    },
+    {
+      "full_name": "Anchen-AI4Math/three-sum-1960614",
+      "url": "https://github.com/Anchen-AI4Math/three-sum-1960614",
+      "title": "Deterministic Integer 3SUM at Exponent 1.960614",
+      "area": "algorithms-and-complexity",
+      "doi": "10.5281/zenodo.23408567",
+      "research_stage": "Lean proof and archived technical report",
+      "verification_status": "Local Lean build reported in repository; no independent platform acceptance claimed here",
+      "publication_status": "Public technical report and artifacts, Zenodo v1.0.0",
+      "indexed_on": "2026-12-08"
+    },
+    {
       "full_name": "Anchen-AI4Math/hlawka-diagonal-certificates",
       "doi": "10.5281/zenodo.23444667",
       "title": "Sharp diagonal Hlawka certificates",
