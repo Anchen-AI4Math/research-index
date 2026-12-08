@@ -6,17 +6,31 @@ Anchen AI4Math 的研究导航：集中查找课题、源码、状态文档与�
 
 | 项目 | 研究方向 | 进展与证据入口 |
 | --- | --- | --- |
-| [3SUM](https://github.com/Anchen-AI4Math/3sum) | 算法分析、复杂度与解析证书 | [研究阶段与成果归档](https://github.com/Anchen-AI4Math/3sum#readme) · [DOI](https://doi.org/10.5281/zenodo.23408567) |
+| [3SUM](https://github.com/Anchen-AI4Math/3sum) | 算法分析、复杂度与解析证书 | [研究阶段与成果归档](https://github.com/Anchen-AI4Math/3sum#readme) · [1.960614 Lean 证书](https://github.com/Anchen-AI4Math/three-sum-1960614) · [DOI](https://doi.org/10.5281/zenodo.23408567) |
 | [Average Sensitivity](https://github.com/Anchen-AI4Math/average-sensitivity-lean) | 多项式阈值函数、Lean 形式化 | [1881/500: Lean Verified; Lean + nanoda passed](https://github.com/bigospeedrun/verifier/issues/49#issuecomment-6364666620) · [DOI](https://doi.org/10.5281/zenodo.24596575) |
 | [Prove2Me Workspace](https://github.com/Anchen-AI4Math/prove2me_workspace) | 多课题研究与共享 Lean/Mathlib 环境 | [工作区说明](https://github.com/Anchen-AI4Math/prove2me_workspace#readme) |
 | [Sharp diagonal Hlawka](https://github.com/Anchen-AI4Math/hlawka-diagonal-certificates) | 复数 ℓp 最优 Hlawka 常数，p ≥ 21 的计算机辅助证明 | [论文预印本 v2](https://github.com/Anchen-AI4Math/hlawka-diagonal-certificates/blob/main/paper/main.pdf) · [完整 Lean / 平台证明通过，零开放依赖](https://github.com/Anchen-AI4Math/hlawka-diagonal-certificates/blob/main/formalization/README.md) · [正式 mission 已批准，campaign 认证 cutoff 21](https://prove2.me/missions/8e2bd9f5-57b1-4d55-aab4-a94532a6d6b8) · [DOI](https://doi.org/10.5281/zenodo.23444667) |
 | [Angel–Devil](https://github.com/Anchen-AI4Math/angel-devil) | Berlekamp/Kutz 1 阶围困与 Máthé 2 阶必赢的 Lean 形式化；整数力量完整分类 | [分类 Proved；228 个本地定理验证通过；开放叶子 0](https://github.com/Anchen-AI4Math/angel-devil/blob/main/verification/classification-audit.md) · [统一 mission：分类 Proved，4/4 里程碑完成](https://prove2.me/missions/Angel-Devil%3A_Complete_Integer-Power_Classification) · [DOI](https://doi.org/10.5281/zenodo.24597331) |
 
-本目录汇总各仓库，不复制证明源码。研究仓库已统一迁入 Anchen-AI4Math 组织；本目录链接指向迁移后的正式地址。
+本目录汇总研究成果与公开验证材料，不复制证明源码。未公开源码的项目使用公开归档链接。
+
+## 预印本与计算证书
+
+| 项目 | 结果与边界 | 复现与引用 |
+| --- | --- | --- |
+| 覆盖时间比较 | 加权无自环版本的最优常数介于 3/2 和 2；Lean 验证的是 3/2 下界构造。 | [Zenodo v2](https://doi.org/10.5281/zenodo.24681976) |
+| 加权子序列普适指数 | 游程编码下的精确删除优化算法，预印本。 | [Zenodo](https://doi.org/10.5281/zenodo.24629319) |
+| van der Waerden 下界 | 显式二染色与 Lean 证书给出 W(3,33) > 1088；不是精确值。 | [源码](https://github.com/Anchen0823/vdw-3-33-1088-lean) · [DOI](https://doi.org/10.5281/zenodo.24967144) |
+| ζ(9) 研究笔记 | 局部构造、计算与开放问题；未证明 ζ(9) 无理。 | [源码](https://github.com/Anchen-AI4Math/zeta9-research-notes) · [DOI](https://doi.org/10.5281/zenodo.22951155) |
+
+## 研究工具与学习
+
+- [MathForge](https://github.com/Anchen0823/MathForge)：记录数学尝试、Lean 验证与依赖。
+- [Lean Odyssey](https://github.com/Anchen0823/lean-odyssey)：用 Lean 4 练习本科数学证明的交互式课程。
 
 ## Lean 社区贡献
 
-Anchen0823 向 Lean 社区的[黎曼猜想形式化仓库](https://github.com/leanprover-community/riemann-hypothesis)提交了两项证明精简。截至 2026-11-24，两份 PR 均待上游审阅。下列构建在贡献者的 fork 上使用上游锁定的 Lean 4.37.0-rc1 和 Mathlib 版本完成。
+Anchen0823 向 Lean 社区的[黎曼猜想形式化仓库](https://github.com/leanprover-community/riemann-hypothesis)提交了两项证明精简。两项贡献均已由上游合并。下列构建在贡献者的 fork 上使用上游锁定的 Lean 4.37.0-rc1 和 Mathlib 版本完成。
 
 | 上游 PR | 证明改动 | 构建通过的范围 |
 | --- | --- | --- |
